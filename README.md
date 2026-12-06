@@ -65,4 +65,4 @@ Developed an SMS spam classification model using text preprocessing, tokenizatio
 
 ## Link to the Project Notebooks<br>
 
-[View All Projects on Google Drive](https://drive.google.com/drive/folders/1IjDROkwodxiaihLlmZoqeCgKcfYSYQOt?usp=drive_link)<br>
+[View All Projects on Google Drive](https://drive.google.com/drive/folders/1IjDROkwodxiaihLlmZoqeCgKcfYSYQOt?usp=sharing)<br>
